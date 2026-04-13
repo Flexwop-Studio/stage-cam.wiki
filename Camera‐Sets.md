@@ -1,6 +1,6 @@
 # Camera Sets
 
-Camera Sets let you organize your cameras into groups — one set per location, 
+Camera Sets let you organize your cameras into groups, one set per location, 
 scene or build. Each set has 9 slots.
 
 ## Switching Sets
