@@ -1,7 +1,8 @@
 # Shader Compatibility
 
 StageCam works with shader packs but some effects may cause visual artifacts.
--# We are working on trying to fix these Issues so you can play with Bloom and TAA.
+
+_We are working on trying to fix these Issues so you can play with Bloom and TAA._
 
 ## Known Issues
 | Effect | Problem |
